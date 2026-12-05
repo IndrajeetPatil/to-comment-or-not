@@ -49,7 +49,7 @@ The visual design specification of the To Comment or Not To Comment presentation
 
 ## Overview
 
-The visual design is built on Quarto's RevealJS `simple` theme, optimized for clarity, accessibility, and colorblind friendliness. It employs a clean white canvas, high-contrast dark text, ColorBrewer Dark2-inspired callout accents (purple for good practices, gold for cautions), structured comparison tables, and SVG icons.
+The visual design is built on Quarto's RevealJS `simple` theme, optimized for clarity, accessibility, and colorblind friendliness. It employs a clean white canvas, high-contrast dark text, ColorBrewer Dark2-inspired callout accents (purple for good practices, gold for cautions), and structured comparison tables.
 
 The theme format is Quarto RevealJS (`theme: simple`). Custom styles are defined in `style.css` and mirrored in the front matter above.
 
@@ -74,7 +74,6 @@ The theme format is Quarto RevealJS (`theme: simple`). Custom styles are defined
 
 - **Callouts:** `.callout-tip` and `.callout-caution` use tint backings and icons without coloured borders.
 - **Code Comparison Tables:** `.smaller table` with code blocks styled on `#f8f9fa` backings for side-by-side good vs. bad commenting comparisons.
-- **Icons:** SVG mask icons (`.deck-icon`) using Font Awesome Free paths rendered via CSS masks in `currentColor`.
 
 ## Do's and Don'ts
 
