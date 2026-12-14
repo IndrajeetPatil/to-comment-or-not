@@ -1,6 +1,6 @@
 # To Comment or Not To Comment
 
-[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/to-comment-or-not/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/to-comment-or-not/actions/workflows/build-presentation.yaml)
+[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/to-comment-or-not/actions/workflows/build-presentation-python.yaml/badge.svg)](https://github.com/IndrajeetPatil/to-comment-or-not/actions/workflows/build-presentation-python.yaml)
 
 This presentation summarises my understanding of best practices for code comments in software development.
 
