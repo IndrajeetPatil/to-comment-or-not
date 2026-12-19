@@ -28,7 +28,12 @@ format:
 execute:
   echo: true
   eval: false
-keywords: ["comments", "software-engineering", "computer-science", "software-development", "code-documentation"]
+keywords:
+  - "comments"
+  - "software-engineering"
+  - "computer-science"
+  - "software-development"
+  - "code-documentation"
 description-meta: "A comprehensive guide to code commenting best practices for software development. Learn when, how, and why to write effective comments that enhance code clarity and maintainability."
 license: "CC0 1.0 Universal"
 pagetitle: "To Comment or Not To Comment"
